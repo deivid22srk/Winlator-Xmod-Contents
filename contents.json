@@ -43,13 +43,13 @@
   },
   {
     "type": "DXVK",
-    "verName": "dxvk-2.7.1-63-7cb8e5f.wcp",
+    "verName": "dxvk-2.7.1-63-7cb8e5f",
     "verCode": 1,
     "remoteUrl": "https://github.com/deivid22srk/Winlator-Xmod-Contents/releases/download/Dxvk/dxvk-2.7.1-63-7cb8e5f.wcp"
   },
   {
     "type": "DXVK",
-    "verName": "async-1.10.3.1.wcp",
+    "verName": "async-1.10.3.1",
     "verCode": 1,
     "remoteUrl": "https://github.com/deivid22srk/Winlator-Xmod-Contents/releases/download/Dxvk/dxvk-async-1.10.3.1.wcp"
   },
