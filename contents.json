@@ -1,0 +1,7 @@
+[
+  { "type": "Box64", "verName": "0.3.2", "verCode": 1, "remoteUrl": "https://gitlab.com/winlator3/winlator-extra/-/raw/main/box64/box64-0.3.2.wcp" },
+  { "type": "Box64", "verName": "0.3.6", "verCode": 1, "remoteUrl": "https://gitlab.com/winlator3/winlator-extra/-/raw/main/box64/box64-0.3.6.wcp" },
+  { "type": "DXVK", "verName": "2.4.1", "verCode": 1, "remoteUrl": "https://gitlab.com/winlator3/winlator-extra/-/raw/main/dxvk/dxvk-2.4.1.wcp" },
+  { "type": "FEXCore", "verName": "2505", "verCode": 1, "remoteUrl": "https://gitlab.com/winlator3/winlator-extra/-/raw/main/fexcore/fexcore-2505.wcp" },
+  { "type": "Proton", "verName": "10-arm64ec", "verCode": 1, "remoteUrl": "http://exemplo.com" }   
+]
