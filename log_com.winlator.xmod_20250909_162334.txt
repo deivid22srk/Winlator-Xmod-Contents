@@ -1,0 +1,88 @@
+--------- beginning of main
+09-09 16:23:59.363 I/libc    (21708): SetHeapTaggingLevel: tag level set to 0
+09-09 16:23:59.375 I/m.winlator.xmod(21708): Late-enabling -Xcheck:jni
+09-09 16:23:59.403 I/m.winlator.xmod(21708): Using CollectorTypeCC GC.
+09-09 16:23:59.418 D/nativeloader(21708): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+09-09 16:23:59.470 D/ApplicationLoaders(21708): Returning zygote-cached class loader: /system/framework/android.test.base.jar
+09-09 16:23:59.470 D/ApplicationLoaders(21708): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+09-09 16:23:59.470 D/ApplicationLoaders(21708): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+09-09 16:23:59.472 W/ziparchive(21708): Unable to open '/data/app/~~MEit_BCGg0NRiIhHcemenQ==/com.winlator.xmod-h_Pnh0B-5HgMJa9235nikw==/base.dm': No such file or directory
+09-09 16:23:59.472 W/ziparchive(21708): Unable to open '/data/app/~~MEit_BCGg0NRiIhHcemenQ==/com.winlator.xmod-h_Pnh0B-5HgMJa9235nikw==/base.dm': No such file or directory
+09-09 16:23:59.711 D/nativeloader(21708): Configuring clns-7 for other apk /data/app/~~MEit_BCGg0NRiIhHcemenQ==/com.winlator.xmod-h_Pnh0B-5HgMJa9235nikw==/base.apk. target_sdk_version=28, uses_libraries=, library_path=/data/app/~~MEit_BCGg0NRiIhHcemenQ==/com.winlator.xmod-h_Pnh0B-5HgMJa9235nikw==/lib/arm64:/data/app/~~MEit_BCGg0NRiIhHcemenQ==/com.winlator.xmod-h_Pnh0B-5HgMJa9235nikw==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.winlator.xmod
+09-09 16:23:59.711 D/nativeloader(21708): Extending system_exposed_libraries: libbinauralrenderer_wrapper.qti.so:libhoaeffects.qti.so:libjni_helper.motocameradesktop.so:libimgTuner_jni.motoimagetuner.so:libupdateprof.qti.so:libdiag_system.qti.so:libqape.qti.so:libqesdk_ndk_platform.qti.so:liblistenjni.qti.so
+09-09 16:23:59.728 V/GraphicsEnvironment(21708): Currently set values for:
+09-09 16:23:59.728 V/GraphicsEnvironment(21708):   angle_gl_driver_selection_pkgs=[]
+09-09 16:23:59.728 V/GraphicsEnvironment(21708):   angle_gl_driver_selection_values=[]
+09-09 16:23:59.728 V/GraphicsEnvironment(21708): Global.Settings values are invalid: number of packages: 0, number of values: 0
+09-09 16:23:59.729 V/GraphicsEnvironment(21708): Neither updatable production driver nor prerelease driver is supported.
+09-09 16:23:59.775 I/Typeface(21708): updateThemeFont new=Rookery-Regular;old=sans-serif;new=Rookery-Stacked;old=
+09-09 16:23:59.820 D/AppCompatDelegate(21708): Checking for metadata for AppLocalesMetadataHolderService : Service not found
+09-09 16:23:59.889 W/m.winlator.xmod(21708): Accessing hidden method Landroid/view/View;->computeFitSystemWindows(Landroid/graphics/Rect;Landroid/graphics/Rect;)Z (unsupported, reflection, allowed)
+09-09 16:23:59.889 W/m.winlator.xmod(21708): Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+09-09 16:23:59.902 D/CompatChangeReporter(21708): Compat change id reported: 37756858; UID 10583; state: ENABLED
+09-09 16:24:00.145 W/HWUI    (21708): Unknown dataspace 0
+09-09 16:24:00.164 I/Choreographer(21708): Skipped 49 frames!  The application may be doing too much work on its main thread.
+09-09 16:24:00.213 W/libc    (21708): Access denied finding property "vendor.display.enable_optimal_refresh_rate"
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): QUALCOMM build                   : 923a446bf8, I23d7d7df15
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): Build Date                       : 09/05/24
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): OpenGL ES Shader Compiler Version: EV031.35.01.12
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): Local Branch                     : 
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): Remote Branch                    : refs/tags/AU_LINUX_ANDROID_LA.UM.9.14.11.00.00.571.148
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): Remote Branch                    : NONE
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): Reconstruct Branch               : NOTHING
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): Build Config                     : S P 10.0.7 AArch64
+09-09 16:24:00.215 I/AdrenoGLES-0(21708): Driver Path                      : /vendor/lib64/egl/libGLESv2_adreno.so
+09-09 16:24:00.223 I/AdrenoGLES-0(21708): PFP: 0x016ee201, ME: 0x00000000
+09-09 16:24:00.247 I/HWUI    (21708): setGrContext nullptr-->validptr
+09-09 16:24:01.271 I/m.winlator.xmod(21708): Compiler allocated 4212KB to compile void android.widget.TextView.<init>(android.content.Context, android.util.AttributeSet, int, int)
+09-09 16:24:01.304 W/m.winlator.xmod(21708): Unable to open libdolphin.so: dlopen failed: library "libdolphin.so" not found.
+09-09 16:24:01.389 W/WindowOnBackDispatcher(21708): OnBackInvokedCallback is not enabled for the application.
+09-09 16:24:01.389 W/WindowOnBackDispatcher(21708): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+09-09 16:24:01.640 I/m.winlator.xmod(21708): Compiler allocated 5364KB to compile void android.view.ViewRootImpl.performTraversals()
+09-09 16:24:02.436 W/WindowOnBackDispatcher(21708): OnBackInvokedCallback is not enabled for the application.
+09-09 16:24:02.436 W/WindowOnBackDispatcher(21708): Set 'android:enableOnBackInvokedCallback="true"' in the application manifest.
+09-09 16:24:02.468 D/AndroidRuntime(21708): Shutting down VM
+--------- beginning of crash
+09-09 16:24:02.476 E/AndroidRuntime(21708): FATAL EXCEPTION: main
+09-09 16:24:02.476 E/AndroidRuntime(21708): Process: com.winlator.xmod, PID: 21708
+09-09 16:24:02.476 E/AndroidRuntime(21708): android.view.InflateException: Binary XML file line #28 in com.winlator.xmod:layout/container_detail_fragment: Binary XML file line #28 in com.winlator.xmod:layout/container_detail_fragment: Error inflating class com.google.android.material.card.MaterialCardView
+09-09 16:24:02.476 E/AndroidRuntime(21708): Caused by: android.view.InflateException: Binary XML file line #28 in com.winlator.xmod:layout/container_detail_fragment: Error inflating class com.google.android.material.card.MaterialCardView
+09-09 16:24:02.476 E/AndroidRuntime(21708): Caused by: java.lang.reflect.InvocationTargetException
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at java.lang.reflect.Constructor.newInstance0(Native Method)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at java.lang.reflect.Constructor.newInstance(Constructor.java:343)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.createView(LayoutInflater.java:742)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:894)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.createViewFromTag(LayoutInflater.java:849)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.rInflate(LayoutInflater.java:1011)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:972)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.rInflate(LayoutInflater.java:1014)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:972)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.rInflate(LayoutInflater.java:1014)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.rInflateChildren(LayoutInflater.java:972)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.inflate(LayoutInflater.java:570)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.view.LayoutInflater.inflate(LayoutInflater.java:462)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.winlator.xmod.ContainerDetailFragment.onCreateView(ContainerDetailFragment.java:313)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at androidx.fragment.app.Fragment.performCreateView(Fragment.java:3114)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at androidx.fragment.app.FragmentStateManager.createView(FragmentStateManager.java:557)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at androidx.fragment.app.FragmentStateManager.moveToExpectedState(FragmentStateManager.java:272)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at androidx.fragment.app.FragmentManager.executeOpsTogether(FragmentManager.java:1943)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at androidx.fragment.app.FragmentManager.removeRedundantOperationsAndExecute(FragmentManager.java:1839)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at androidx.fragment.app.FragmentManager.execPendingActions(FragmentManager.java:1782)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at androidx.fragment.app.FragmentManager$5.run(FragmentManager.java:565)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.os.Handler.handleCallback(Handler.java:1001)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.os.Handler.dispatchMessage(Handler.java:105)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.os.Looper.loopOnce(Looper.java:268)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.os.Looper.loop(Looper.java:384)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at android.app.ActivityThread.main(ActivityThread.java:8936)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at java.lang.reflect.Method.invoke(Native Method)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:580)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:907)
+09-09 16:24:02.476 E/AndroidRuntime(21708): Caused by: java.lang.IllegalArgumentException: The style on this component requires your app theme to be Theme.MaterialComponents (or a descendant).
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.google.android.material.internal.ThemeEnforcement.checkTheme(ThemeEnforcement.java:247)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.google.android.material.internal.ThemeEnforcement.checkMaterialTheme(ThemeEnforcement.java:216)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.google.android.material.internal.ThemeEnforcement.checkCompatibleTheme(ThemeEnforcement.java:144)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.google.android.material.internal.ThemeEnforcement.obtainStyledAttributes(ThemeEnforcement.java:76)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.google.android.material.card.MaterialCardView.<init>(MaterialCardView.java:170)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	at com.google.android.material.card.MaterialCardView.<init>(MaterialCardView.java:160)
+09-09 16:24:02.476 E/AndroidRuntime(21708): 	... 29 more
+09-09 16:24:02.492 I/Process (21708): Sending signal. PID: 21708 SIG: 9
